@@ -20,4 +20,6 @@
 [从ES6重新认识JavaScript设计模式(五): 代理模式和Proxy](https://www.jianshu.com/p/d791a84c5733)
 
 [从ES6重新认识JavaScript设计模式(六): 装饰器模式](https://www.jianshu.com/p/9c3f55e47399)
+
+[JavaScript 教程  --  菜鸟教程](http://www.runoob.com/js/js-tutorial.html)
  
